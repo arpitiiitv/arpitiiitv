@@ -28,7 +28,7 @@ Client code is private, so this is what each system does and what it changed.
 
 | Project | What it is |
 | --- | --- |
-| [**AI Architecture Interview OS**](https://arpitiiitv.github.io/GenAIPrep/) | 110 worked questions on RAG, agents, evals, guardrails and LLM serving · [code](https://github.com/arpitiiitv/GenAIPrep) |
+| [**AI Architecture Interview OS**](https://arpitiiitv.github.io/GenAIPrep/) | 114 worked questions on RAG, agents, evals, guardrails and LLM serving · [code](https://github.com/arpitiiitv/GenAIPrep) |
 | [**NextWord Lab**](https://arpitiiitv.github.io/NEXTWORD-LAB/) | Train a small next-token model in your browser and see what context, temperature and top-p do · [code](https://github.com/arpitiiitv/NEXTWORD-LAB) |
 | [**MCP Applications**](https://github.com/arpitiiitv/MCP-Applications) | A FastMCP server that lets Claude Desktop answer questions about my background |
 | [**PixelLab**](https://arpitiiitv.github.io/PixelLAB/) | An interactive classroom tool for pixels, RGB, frames and FPS · [code](https://github.com/arpitiiitv/PixelLAB) |
